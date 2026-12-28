@@ -2,7 +2,7 @@
 // .env.local once a real domain is purchased - nothing else in the app
 // needs to change (see PRD Section 8, Domain note).
 export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://nyazulansari.duckdns.org";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://nyazulansari.dev";
 
 export const siteConfig = {
   name: "Nyazul Ansari",
