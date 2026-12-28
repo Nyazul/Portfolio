@@ -1,8 +1,6 @@
-// Single source of truth for the site URL. Update NEXT_PUBLIC_SITE_URL in
-// .env.local once a real domain is purchased - nothing else in the app
-// needs to change (see PRD Section 8, Domain note).
-export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://nyazulansari.dev";
+// Single source of truth for the site URL. A constant, not an env var: a stale
+// value saved in Vercel once pointed every share preview at a dead domain.
+export const siteUrl = "https://nyazulansari.dev";
 
 export const siteConfig = {
   name: "Nyazul Ansari",

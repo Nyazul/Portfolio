@@ -284,9 +284,8 @@ and the section reports "unavailable".
       is unset (still needs the real key set in Vercel, see below)
 - [ ] Generate the `GITHUB_TOKEN` PAT and set it in Vercel's env vars
       (needed for Phase 4b)
-- [ ] Point `nyazulansari.duckdns.org`'s CNAME at Vercel and add it as a
-      custom domain in Vercel project settings (or swap in a purchased
-      domain — `NEXT_PUBLIC_SITE_URL` is the only place it's referenced)
+- [x] Custom domain `nyazulansari.dev` is live on Vercel — `siteUrl` in
+      `lib/site-config.ts` is the only place it's set
 - [ ] iOS Safari real-device check (see above)
 - [ ] Re-run `npm run lint` and clear whatever warnings remain (trivial, low
       priority; `Database.tsx`'s old unused-var warning is already gone)
